@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:demand-detail",
+  "title": "需求详情",
+  "description": "需求详情含归属方与联系方式可见性；未认证会员拿到的 contact_name/contact_phone 为 null。",
+  "x-page": "demand-detail",
+  "x-miniapp": "miniapp/src/pages/demand-detail/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/demands/{demand_id}",
+    "query": []
+  },
+  "x-cases": [
+    {
+      "id": "demand-detail.dm-3001",
+      "path_params": {
+        "demand_id": "dm_3001"
+      },
+      "query": {}
+    }
+  ],
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "summary",
+    "description",
+    "category",
+    "city",
+    "budget_min",
+    "budget_max",
+    "status",
+    "created_at",
+    "owner",
+    "contact",
+    "attachments"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "city": {
+      "type": "string",
+      "minLength": 1
+    },
+    "budget_min": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "budget_max": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "pending_review",
+        "published",
+        "matched",
+        "closed",
+        "rejected"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "owner": {
+      "type": "object",
+      "required": [
+        "nickname",
+        "company_name",
+        "verified"
+      ],
+      "properties": {
+        "nickname": {
+          "type": "string",
+          "minLength": 1
+        },
+        "company_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "contact": {
+      "type": "object",
+      "required": [
+        "visible",
+        "contact_name",
+        "contact_phone"
+      ],
+      "properties": {
+        "visible": {
+          "type": "boolean"
+        },
+        "contact_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contact_phone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "file_name",
+          "download_url"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "file_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "download_url": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:profile",
+  "title": "我的",
+  "description": "个人中心汇总会员身份、企业信息与三类计数。",
+  "x-page": "profile",
+  "x-miniapp": "miniapp/src/pages/profile/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/me",
+    "query": []
+  },
+  "x-cases": [
+    {
+      "id": "profile.default",
+      "query": {}
+    }
+  ],
+  "type": "object",
+  "required": [
+    "nickname",
+    "avatar_url",
+    "member_no",
+    "member_since",
+    "company",
+    "verification_status",
+    "stats",
+    "unread"
+  ],
+  "properties": {
+    "nickname": {
+      "type": "string",
+      "minLength": 1
+    },
+    "avatar_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "member_no": {
+      "type": "string",
+      "minLength": 1
+    },
+    "member_since": {
+      "type": "string",
+      "format": "date"
+    },
+    "company": {
+      "type": "object",
+      "required": [
+        "name",
+        "role",
+        "verified"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "unsubmitted",
+        "pending",
+        "approved",
+        "rejected"
+      ]
+    },
+    "stats": {
+      "type": "object",
+      "required": [
+        "signup_count",
+        "demand_count",
+        "deal_count"
+      ],
+      "properties": {
+        "signup_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "demand_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "deal_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    },
+    "unread": {
+      "type": "object",
+      "required": [
+        "messages"
+      ],
+      "properties": {
+        "messages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

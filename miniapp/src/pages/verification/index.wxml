@@ -1,0 +1,10 @@
+<view class="page-verification">
+  <t-tag theme="warning">{{view.statusText}}</t-tag>
+  <view class="submitted">提交时间 {{view.submittedAt}}</view>
+  <view wx:if="{{view.rejectReason}}" class="reject">{{view.rejectReason}}</view>
+  <view class="company">{{view.companyName}} · {{view.creditCode}}</view>
+  <view class="materials">
+    <view wx:for="{{view.materials}}" wx:key="fileName">{{item.type}} · {{item.fileName}} · {{item.status}}</view>
+  </view>
+  <t-button wx:if="{{view.canResubmit}}">重新提交认证</t-button>
+</view>

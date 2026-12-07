@@ -1,0 +1,9 @@
+<view class="page-activity-list">
+  <view class="summary">共 {{view.total}} 场活动</view>
+  <view class="card" wx:for="{{view.items}}" wx:key="id">
+    <view class="title">{{item.title}}</view>
+    <view class="meta">{{item.startAt}} · {{item.venue}}</view>
+    <view class="seats">{{item.seats}}</view>
+    <t-tag theme="primary">{{item.stateText}}</t-tag>
+  </view>
+</view>

@@ -1,0 +1,299 @@
+[
+  {
+    "id": "act_1001",
+    "title": "会员开放日：AI 与产业落地",
+    "cover_url": "https://static.example.com/covers/act_1001.jpg",
+    "summary": "半日开放日，会员企业分享 AI 在制造、零售场景的落地经验，并开放空间参观。",
+    "start_at": "2026-12-20T14:00:00+08:00",
+    "end_at": "2026-12-20T17:00:00+08:00",
+    "venue": {
+      "name": "云栖厅",
+      "address": "杭州市余杭区文一西路 999 号 3 号楼 2 层",
+      "city": "杭州"
+    },
+    "capacity": 60,
+    "enrolled_count": 42,
+    "signup_deadline": "2026-12-18T23:59:59+08:00",
+    "organizer": {
+      "brand_name": "云枢空间运营中心",
+      "contact_name": "周沐"
+    },
+    "agenda": [
+      {
+        "time": "14:00",
+        "title": "签到与自由交流"
+      },
+      {
+        "time": "14:30",
+        "title": "主题分享：AI 质检的产线实践"
+      },
+      {
+        "time": "16:00",
+        "title": "空间参观与对接"
+      }
+    ],
+    "notice": "请携带会员卡签到；活动提供茶歇，不接受现场空降。",
+    "status": "published",
+    "tags": [
+      "AI",
+      "制造业",
+      "会员专属"
+    ]
+  },
+  {
+    "id": "act_1002",
+    "title": "产业资源对接会 · 智能制造专场",
+    "cover_url": "https://static.example.com/covers/act_1002.jpg",
+    "summary": "12 家智能制造需求方与 20 家供给方一对一轮桌对接。",
+    "start_at": "2026-12-24T09:30:00+08:00",
+    "end_at": "2026-12-24T12:00:00+08:00",
+    "venue": {
+      "name": "对接厅 A",
+      "address": "杭州市余杭区文一西路 999 号 1 号楼 1 层",
+      "city": "杭州"
+    },
+    "capacity": 40,
+    "enrolled_count": 38,
+    "signup_deadline": "2026-12-22T18:00:00+08:00",
+    "organizer": {
+      "brand_name": "云枢产业服务部",
+      "contact_name": "许禾"
+    },
+    "agenda": [
+      {
+        "time": "09:30",
+        "title": "需求发布"
+      },
+      {
+        "time": "10:30",
+        "title": "一对一轮桌"
+      }
+    ],
+    "notice": "报名需审核，审核通过后短信通知桌号。",
+    "status": "published",
+    "tags": [
+      "智能制造",
+      "对接"
+    ]
+  },
+  {
+    "id": "act_1003",
+    "title": "企业家闭门午餐会",
+    "cover_url": "https://static.example.com/covers/act_1003.jpg",
+    "summary": "限额 16 人的闭门交流，本期主题为「出海第一步」。",
+    "start_at": "2026-12-27T11:30:00+08:00",
+    "end_at": "2026-12-27T13:30:00+08:00",
+    "venue": {
+      "name": "会员餐厅",
+      "address": "杭州市余杭区文一西路 999 号 3 号楼 1 层",
+      "city": "杭州"
+    },
+    "capacity": 16,
+    "enrolled_count": 16,
+    "signup_deadline": "2026-12-25T18:00:00+08:00",
+    "organizer": {
+      "brand_name": "云枢会员服务中心",
+      "contact_name": "陆遥"
+    },
+    "agenda": [
+      {
+        "time": "11:30",
+        "title": "午餐与自我介绍"
+      },
+      {
+        "time": "12:20",
+        "title": "主题讨论"
+      }
+    ],
+    "notice": "名额已满，报名需候补。",
+    "status": "published",
+    "tags": [
+      "闭门会",
+      "出海"
+    ]
+  },
+  {
+    "id": "act_1004",
+    "title": "空间运营开放日",
+    "cover_url": "https://static.example.com/covers/act_1004.jpg",
+    "summary": "面向新会员的空间参观与入驻政策答疑。",
+    "start_at": "2027-01-08T14:30:00+08:00",
+    "end_at": "2027-01-08T16:30:00+08:00",
+    "venue": {
+      "name": "云栖厅",
+      "address": "杭州市余杭区文一西路 999 号 3 号楼 2 层",
+      "city": "杭州"
+    },
+    "capacity": 30,
+    "enrolled_count": 9,
+    "signup_deadline": "2027-01-06T23:59:59+08:00",
+    "organizer": {
+      "brand_name": "云枢空间运营中心",
+      "contact_name": "周沐"
+    },
+    "agenda": [
+      {
+        "time": "14:30",
+        "title": "空间导览"
+      },
+      {
+        "time": "15:30",
+        "title": "政策答疑"
+      }
+    ],
+    "notice": "参观路线含在建区域，请穿平底鞋。",
+    "status": "published",
+    "tags": [
+      "空间",
+      "新会员"
+    ]
+  },
+  {
+    "id": "act_1005",
+    "title": "会员企业走访：星河智造",
+    "cover_url": "https://static.example.com/covers/act_1005.jpg",
+    "summary": "走进会员企业星河智造，参观柔性产线与数字孪生中控。",
+    "start_at": "2027-01-15T09:00:00+08:00",
+    "end_at": "2027-01-15T12:00:00+08:00",
+    "venue": {
+      "name": "星河智造园区",
+      "address": "杭州市萧山区宁围街道 88 号",
+      "city": "杭州"
+    },
+    "capacity": 25,
+    "enrolled_count": 20,
+    "signup_deadline": "2027-01-12T18:00:00+08:00",
+    "organizer": {
+      "brand_name": "云枢产业服务部",
+      "contact_name": "许禾"
+    },
+    "agenda": [
+      {
+        "time": "09:00",
+        "title": "集合与签到"
+      },
+      {
+        "time": "09:40",
+        "title": "产线参观"
+      }
+    ],
+    "notice": "园区禁止拍照，请勿携带无人机。",
+    "status": "published",
+    "tags": [
+      "走访",
+      "数字孪生"
+    ]
+  },
+  {
+    "id": "act_1006",
+    "title": "年末会员答谢酒会",
+    "cover_url": "https://static.example.com/covers/act_1006.jpg",
+    "summary": "年度答谢酒会，发布年度会员企业榜单。",
+    "start_at": "2027-01-22T18:30:00+08:00",
+    "end_at": "2027-01-22T21:30:00+08:00",
+    "venue": {
+      "name": "顶层花园",
+      "address": "杭州市余杭区文一西路 999 号 3 号楼 22 层",
+      "city": "杭州"
+    },
+    "capacity": 120,
+    "enrolled_count": 120,
+    "signup_deadline": "2027-01-15T23:59:59+08:00",
+    "organizer": {
+      "brand_name": "云枢会员服务中心",
+      "contact_name": "陆遥"
+    },
+    "agenda": [
+      {
+        "time": "18:30",
+        "title": "迎宾与合影"
+      },
+      {
+        "time": "19:30",
+        "title": "年度榜单发布"
+      },
+      {
+        "time": "20:00",
+        "title": "自由交流"
+      }
+    ],
+    "notice": "名额已满，可报名候补；候补转正以短信为准。",
+    "status": "published",
+    "tags": [
+      "酒会",
+      "年度"
+    ]
+  },
+  {
+    "id": "act_1007",
+    "title": "政策申报辅导工作坊",
+    "cover_url": "https://static.example.com/covers/act_1007.jpg",
+    "summary": "专精特新与研发费用加计扣除申报实操辅导，可带材料现场预审。",
+    "start_at": "2027-02-05T13:30:00+08:00",
+    "end_at": "2027-02-05T17:00:00+08:00",
+    "venue": {
+      "name": "培训室 B",
+      "address": "杭州市余杭区文一西路 999 号 1 号楼 3 层",
+      "city": "杭州"
+    },
+    "capacity": 35,
+    "enrolled_count": 12,
+    "signup_deadline": "2027-02-03T18:00:00+08:00",
+    "organizer": {
+      "brand_name": "云枢政策服务组",
+      "contact_name": "沈聿"
+    },
+    "agenda": [
+      {
+        "time": "13:30",
+        "title": "政策要点"
+      },
+      {
+        "time": "15:00",
+        "title": "材料预审"
+      }
+    ],
+    "notice": "建议携带近两年审计报告复印件。",
+    "status": "published",
+    "tags": [
+      "政策",
+      "申报"
+    ]
+  },
+  {
+    "id": "act_1008",
+    "title": "跨境贸易沙龙：东南亚市场",
+    "cover_url": "https://static.example.com/covers/act_1008.jpg",
+    "summary": "东南亚电商与本地化合规经验分享，含 3 个实战案例拆解。",
+    "start_at": "2027-02-12T14:00:00+08:00",
+    "end_at": "2027-02-12T16:30:00+08:00",
+    "venue": {
+      "name": "对接厅 B",
+      "address": "杭州市余杭区文一西路 999 号 1 号楼 1 层",
+      "city": "杭州"
+    },
+    "capacity": 45,
+    "enrolled_count": 31,
+    "signup_deadline": "2027-02-10T18:00:00+08:00",
+    "organizer": {
+      "brand_name": "云枢产业服务部",
+      "contact_name": "许禾"
+    },
+    "agenda": [
+      {
+        "time": "14:00",
+        "title": "市场概况"
+      },
+      {
+        "time": "15:00",
+        "title": "案例拆解"
+      }
+    ],
+    "notice": "现场提供同传设备，需押证件借用。",
+    "status": "published",
+    "tags": [
+      "跨境",
+      "东南亚"
+    ]
+  }
+]

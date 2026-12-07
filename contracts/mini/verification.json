@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:verification",
+  "title": "认证",
+  "description": "会员认证页读取审核状态、驳回原因与已上传材料；status 为 4 值枚举。",
+  "x-page": "verification",
+  "x-miniapp": "miniapp/src/pages/verification/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/me/verification",
+    "query": []
+  },
+  "x-cases": [
+    {
+      "id": "verification.rejected",
+      "query": {}
+    }
+  ],
+  "type": "object",
+  "required": [
+    "status",
+    "submitted_at",
+    "reject_reason",
+    "can_resubmit",
+    "company",
+    "materials"
+  ],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "unsubmitted",
+        "pending",
+        "approved",
+        "rejected"
+      ]
+    },
+    "submitted_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reject_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "can_resubmit": {
+      "type": "boolean"
+    },
+    "company": {
+      "type": "object",
+      "required": [
+        "name",
+        "credit_code"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "credit_code": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "file_name",
+          "status"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "file_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}

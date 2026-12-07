@@ -1,0 +1,8 @@
+<view class="page-profile">
+  <image class="avatar" src="{{view.avatar}}" />
+  <view class="nickname">{{view.nickname}}</view>
+  <view class="member">{{view.memberNo}} · 入会 {{view.memberSince}}</view>
+  <view class="company">{{view.company}} · {{view.role}}</view>
+  <t-tag theme="primary">{{view.verifyText}}</t-tag>
+  <view class="stats">报名 {{view.signupCount}} · 需求 {{view.demandCount}} · 成交 {{view.dealCount}}</view>
+</view>

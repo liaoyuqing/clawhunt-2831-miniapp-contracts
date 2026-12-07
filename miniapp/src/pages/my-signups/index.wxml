@@ -1,0 +1,9 @@
+<view class="page-my-signups">
+  <view class="summary">我的报名 {{view.total}} 条</view>
+  <view class="card" wx:for="{{view.items}}" wx:key="id">
+    <view class="title">{{item.activityTitle}}</view>
+    <view class="meta">{{item.startAt}} · {{item.venue}}</view>
+    <t-tag>{{item.stateText}}</t-tag>
+    <view wx:if="{{item.checkInAt}}" class="checkin">签到 {{item.checkInAt}}</view>
+  </view>
+</view>

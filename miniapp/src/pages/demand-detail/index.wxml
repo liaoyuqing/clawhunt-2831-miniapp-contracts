@@ -1,0 +1,13 @@
+<view class="page-demand-detail">
+  <view class="title">{{view.title}}</view>
+  <view class="meta">{{view.city}} · {{view.category}} · {{view.createdAt}}</view>
+  <view class="budget">预算 {{view.budgetMin}} - {{view.budgetMax}} 分</view>
+  <view class="summary">{{view.summary}}</view>
+  <view class="description">{{view.description}}</view>
+  <view class="owner">{{view.ownerCompany}} · {{view.ownerName}}</view>
+  <view wx:if="{{view.contactVisible}}" class="contact">{{view.contactName}} {{view.contactPhone}}</view>
+  <view wx:else class="contact-locked">认证后可查看联系方式</view>
+  <view class="files">
+    <view wx:for="{{view.attachments}}" wx:key="id">{{item.name}}</view>
+  </view>
+</view>

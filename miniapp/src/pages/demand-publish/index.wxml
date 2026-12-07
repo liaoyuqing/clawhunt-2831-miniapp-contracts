@@ -1,0 +1,7 @@
+<view class="page-demand-publish">
+  <t-picker label="需求分类" range="{{view.categories}}" range-key="label" />
+  <t-picker label="所在城市" range="{{view.cities}}" range-key="name" />
+  <t-picker label="预算区间" range="{{view.budgets}}" range-key="label" />
+  <t-picker label="联系方式可见范围" range="{{view.contactModes}}" range-key="label" />
+  <view class="limits">最多 {{view.maxCount}} 个附件，单个不超过 {{view.maxSize}}MB</view>
+</view>

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "sg_2001",
+    "activity_id": "act_1001",
+    "member_id": "mem_0001",
+    "state_code": 1,
+    "queue_no": "A012",
+    "qr_code_url": "https://static.example.com/qr/sg_2001.png",
+    "created_at": "2026-12-02T10:12:00+08:00",
+    "check_in_at": null,
+    "can_cancel": true
+  },
+  {
+    "id": "sg_2002",
+    "activity_id": "act_1002",
+    "member_id": "mem_0001",
+    "state_code": 0,
+    "queue_no": "B003",
+    "qr_code_url": "https://static.example.com/qr/sg_2002.png",
+    "created_at": "2026-12-05T15:40:00+08:00",
+    "check_in_at": null,
+    "can_cancel": true
+  },
+  {
+    "id": "sg_2003",
+    "activity_id": "act_1003",
+    "member_id": "mem_0001",
+    "state_code": 2,
+    "queue_no": "C000",
+    "qr_code_url": "https://static.example.com/qr/sg_2003.png",
+    "created_at": "2026-12-06T09:02:00+08:00",
+    "check_in_at": null,
+    "can_cancel": false
+  },
+  {
+    "id": "sg_2004",
+    "activity_id": "act_1004",
+    "member_id": "mem_0001",
+    "state_code": 3,
+    "queue_no": "D006",
+    "qr_code_url": "https://static.example.com/qr/sg_2004.png",
+    "created_at": "2026-12-01T11:20:00+08:00",
+    "check_in_at": null,
+    "can_cancel": false
+  },
+  {
+    "id": "sg_2005",
+    "activity_id": "act_1005",
+    "member_id": "mem_0001",
+    "state_code": 4,
+    "queue_no": "E021",
+    "qr_code_url": "https://static.example.com/qr/sg_2005.png",
+    "created_at": "2026-11-20T08:45:00+08:00",
+    "check_in_at": "2026-11-28T09:06:00+08:00",
+    "can_cancel": false
+  },
+  {
+    "id": "sg_2006",
+    "activity_id": "act_1006",
+    "member_id": "mem_0001",
+    "state_code": 5,
+    "queue_no": "W008",
+    "qr_code_url": "https://static.example.com/qr/sg_2006.png",
+    "created_at": "2026-12-07T19:30:00+08:00",
+    "check_in_at": null,
+    "can_cancel": true
+  },
+  {
+    "id": "sg_2007",
+    "activity_id": "act_1007",
+    "member_id": "mem_0001",
+    "state_code": 1,
+    "queue_no": "F004",
+    "qr_code_url": "https://static.example.com/qr/sg_2007.png",
+    "created_at": "2026-12-06T20:10:00+08:00",
+    "check_in_at": null,
+    "can_cancel": true
+  }
+]

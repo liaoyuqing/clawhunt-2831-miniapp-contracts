@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:activity-list",
+  "title": "活动列表",
+  "description": "活动列表分页；signup_state 是本页最脆弱的枚举（6 个状态 + 未报名时的 null）。",
+  "x-page": "activity-list",
+  "x-miniapp": "miniapp/src/pages/activity-list/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/activities",
+    "query": [
+      "page",
+      "page_size",
+      "state"
+    ]
+  },
+  "x-cases": [
+    {
+      "id": "activity-list.page-1",
+      "query": {
+        "page": 1,
+        "page_size": 10
+      }
+    }
+  ],
+  "type": "object",
+  "required": [
+    "items",
+    "page",
+    "total",
+    "has_more"
+  ],
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "start_at",
+          "venue_name",
+          "signup_state",
+          "capacity",
+          "enrolled_count"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "venue_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "signup_state": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "pending",
+              "approved",
+              "rejected",
+              "cancelled",
+              "attended",
+              "waitlisted",
+              null
+            ]
+          },
+          "capacity": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "enrolled_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "has_more": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true
+}

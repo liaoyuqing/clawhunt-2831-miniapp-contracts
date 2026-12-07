@@ -1,0 +1,13 @@
+<view class="page-demand-square">
+  <view class="filters">
+    <t-tag wx:for="{{view.categories}}" wx:key="*this">{{item}}</t-tag>
+    <t-tag wx:for="{{view.cities}}" wx:key="*this">{{item}}</t-tag>
+  </view>
+  <view class="summary">共 {{view.total}} 条需求</view>
+  <view class="card" wx:for="{{view.items}}" wx:key="id">
+    <view class="title">{{item.title}}</view>
+    <view class="meta">{{item.city}} · {{item.category}}</view>
+    <view class="budget">{{item.budgetMin}} - {{item.budgetMax}} 分</view>
+    <t-tag>{{item.statusText}}</t-tag>
+  </view>
+</view>

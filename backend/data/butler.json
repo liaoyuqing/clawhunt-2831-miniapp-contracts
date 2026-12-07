@@ -1,0 +1,61 @@
+{
+  "conversation_id": "but_9001",
+  "title": "会员管家 · 资源对接",
+  "butler": {
+    "name": "管家小满",
+    "avatar_url": "https://static.example.com/avatar/butler.png"
+  },
+  "has_more": false,
+  "cursor": null,
+  "messages": [
+    {
+      "id": "msg_9001",
+      "role": "butler",
+      "content": "林先生您好，您发布的「200 人产品发布会场地」已收到 6 条对接意向，我先帮您约了云栖厅的档期。",
+      "created_at": "2026-12-07T09:00:00+08:00",
+      "status": "sent",
+      "cards": [
+        {
+          "type": "activity",
+          "title": "会员开放日：AI 与产业落地",
+          "action_url": "/pages/activity-detail/index?id=act_1001"
+        },
+        {
+          "type": "demand",
+          "title": "寻找 200 人规模的产品发布会场地",
+          "action_url": "/pages/demand-detail/index?id=dm_3001"
+        }
+      ]
+    },
+    {
+      "id": "msg_9002",
+      "role": "member",
+      "content": "好的，麻烦把云栖厅 12 月 20 日下午的档期和报价发我。",
+      "created_at": "2026-12-07T09:03:00+08:00",
+      "status": "sent",
+      "cards": []
+    },
+    {
+      "id": "msg_9003",
+      "role": "butler",
+      "content": "已确认：云栖厅 12 月 20 日 14:00-17:00 可预订，含投影与无线麦，会员价 3800 元/半天。",
+      "created_at": "2026-12-07T09:06:00+08:00",
+      "status": "sent",
+      "cards": []
+    },
+    {
+      "id": "msg_9004",
+      "role": "butler",
+      "content": "另外提醒您，会员认证仍未通过，认证后可查看需求方联系方式。",
+      "created_at": "2026-12-07T09:07:00+08:00",
+      "status": "sent",
+      "cards": [
+        {
+          "type": "verification",
+          "title": "去完成会员认证",
+          "action_url": "/pages/verification/index"
+        }
+      ]
+    }
+  ]
+}

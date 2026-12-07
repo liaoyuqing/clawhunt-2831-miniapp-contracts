@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:my-demands",
+  "title": "我的需求",
+  "description": "我发布的需求列表；status 覆盖草稿/审核中/展示中/已撮合/已关闭/已驳回。",
+  "x-page": "my-demands",
+  "x-miniapp": "miniapp/src/pages/my-demands/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/me/demands",
+    "query": [
+      "page",
+      "page_size"
+    ]
+  },
+  "x-cases": [
+    {
+      "id": "my-demands.page-1",
+      "query": {
+        "page": 1,
+        "page_size": 10
+      }
+    }
+  ],
+  "type": "object",
+  "required": [
+    "items",
+    "page",
+    "total",
+    "has_more"
+  ],
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "status",
+          "created_at",
+          "quote_count",
+          "view_count"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "pending_review",
+              "published",
+              "matched",
+              "closed",
+              "rejected"
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "quote_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "view_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "has_more": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true
+}

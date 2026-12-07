@@ -1,0 +1,225 @@
+[
+  {
+    "summary": "12 月下旬，半天场，需要主会场 + 2 间贵宾室 + 茶歇。",
+    "description": "我们是会员企业云枢智能科技，计划在 12 月下旬举办新品发布会，规模 200 人。需要主会场（剧院式 200 座）、2 间贵宾室、签到区与茶歇区，使用时间半天（含搭建 2 小时）。希望场地方提供投影、无线麦、直播推流网络与停车位。",
+    "category": "venue",
+    "city": "杭州",
+    "budget_min": 2000000,
+    "budget_max": 4000000,
+    "budget_note": "可面议",
+    "status": "published",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-02T10:00:00+08:00",
+    "view_count": 128,
+    "quote_count": 6,
+    "owner": {
+      "member_id": "mem_0001",
+      "nickname": "林知远",
+      "company_name": "云枢智能科技（虚构）",
+      "verified": true
+    },
+    "contact": {
+      "contact_name": "林知远",
+      "contact_phone": "13800000000"
+    },
+    "attachments": [
+      {
+        "id": "att_1",
+        "file_name": "发布会需求说明.pdf",
+        "file_size": 845234,
+        "download_url": "https://static.example.com/files/att_1.pdf"
+      }
+    ],
+    "id": "dm_3001",
+    "title": "寻找 200 人规模的产品发布会场地"
+  },
+  {
+    "summary": "寻找杭州、苏州两地具备 5000 平以上仓储的代运营伙伴。",
+    "description": "需求方为家电品牌，寻找华东区仓储配送合作，要求杭州、苏州各一处 5000 平以上仓库，支持一件代发与退货处理，月度峰值 3 万单。",
+    "category": "supply",
+    "city": "苏州",
+    "budget_min": 5000000,
+    "budget_max": 20000000,
+    "budget_note": "可面议",
+    "status": "matched",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-02T10:00:00+08:00",
+    "view_count": 302,
+    "quote_count": 11,
+    "owner": {
+      "member_id": "mem_0002",
+      "nickname": "顾清和",
+      "company_name": "澄川供应链（虚构）",
+      "verified": true
+    },
+    "contact": {
+      "contact_name": "顾清和",
+      "contact_phone": "13900000001"
+    },
+    "attachments": [],
+    "id": "dm_3002",
+    "title": "华东区仓储配送能力合作"
+  },
+  {
+    "summary": "会员企业寻找消费品牌内容代运营，季度预算 8 万。",
+    "description": "我们是一家消费品牌，希望找有小红书与视频号运营经验的团队，季度合作，包含选题、拍摄、投放与数据复盘。",
+    "category": "marketing",
+    "city": "上海",
+    "budget_min": 4000000,
+    "budget_max": 8000000,
+    "budget_note": "可面议",
+    "status": "published",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-02T10:00:00+08:00",
+    "view_count": 96,
+    "quote_count": 4,
+    "owner": {
+      "member_id": "mem_0002",
+      "nickname": "顾清和",
+      "company_name": "澄川供应链（虚构）",
+      "verified": true
+    },
+    "contact": {
+      "contact_name": "顾清和",
+      "contact_phone": "13900000001"
+    },
+    "attachments": [],
+    "id": "dm_3003",
+    "title": "小红书与视频号内容代运营（季度）"
+  },
+  {
+    "summary": "寻求视觉算法团队共研表面缺陷检测，已有 3 万张标注样本。",
+    "description": "我们已有 3 万张标注样本与两条试点产线，希望寻找视觉算法团队联合开发表面缺陷检测模型，按项目分阶段交付。",
+    "category": "tech",
+    "city": "杭州",
+    "budget_min": 10000000,
+    "budget_max": 30000000,
+    "budget_note": "可面议",
+    "status": "pending_review",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-02T10:00:00+08:00",
+    "view_count": 12,
+    "quote_count": 0,
+    "owner": {
+      "member_id": "mem_0001",
+      "nickname": "林知远",
+      "company_name": "云枢智能科技（虚构）",
+      "verified": true
+    },
+    "contact": {
+      "contact_name": "林知远",
+      "contact_phone": "13800000000"
+    },
+    "attachments": [],
+    "id": "dm_3004",
+    "title": "产线质检视觉算法联合开发"
+  },
+  {
+    "summary": "东南亚市场，要求 5 年以上经验，base 杭州。",
+    "description": "会员企业招聘跨境电商运营负责人，负责东南亚市场从 0 到 1，团队 6 人。",
+    "category": "talent",
+    "city": "杭州",
+    "budget_min": 3000000,
+    "budget_max": 6000000,
+    "budget_note": "可面议",
+    "status": "closed",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-02T10:00:00+08:00",
+    "view_count": 210,
+    "quote_count": 9,
+    "owner": {
+      "member_id": "mem_0002",
+      "nickname": "顾清和",
+      "company_name": "澄川供应链（虚构）",
+      "verified": true
+    },
+    "contact": {
+      "contact_name": "顾清和",
+      "contact_phone": "13900000001"
+    },
+    "attachments": [],
+    "id": "dm_3005",
+    "title": "跨境电商运营负责人（猎聘）"
+  },
+  {
+    "summary": "与已发布需求重复，审核驳回。",
+    "description": "同一需求重复提交，已被驳回。",
+    "category": "venue",
+    "city": "杭州",
+    "budget_min": 500000,
+    "budget_max": 1000000,
+    "budget_note": "可面议",
+    "status": "rejected",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-02T10:00:00+08:00",
+    "view_count": 3,
+    "quote_count": 0,
+    "owner": {
+      "member_id": "mem_0001",
+      "nickname": "林知远",
+      "company_name": "云枢智能科技（虚构）",
+      "verified": true
+    },
+    "contact": {
+      "contact_name": "林知远",
+      "contact_phone": "13800000000"
+    },
+    "attachments": [],
+    "id": "dm_3006",
+    "title": "园区年会场地租赁（重复发布）"
+  },
+  {
+    "summary": "尚未提交审核的草稿。",
+    "description": "草稿：品牌视觉升级，含 logo、VI 手册与包装。",
+    "category": "marketing",
+    "city": "杭州",
+    "budget_min": 2000000,
+    "budget_max": 5000000,
+    "budget_note": "可面议",
+    "status": "draft",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-02T10:00:00+08:00",
+    "view_count": 0,
+    "quote_count": 0,
+    "owner": {
+      "member_id": "mem_0001",
+      "nickname": "林知远",
+      "company_name": "云枢智能科技（虚构）",
+      "verified": true
+    },
+    "contact": {
+      "contact_name": "林知远",
+      "contact_phone": "13800000000"
+    },
+    "attachments": [],
+    "id": "dm_3007",
+    "title": "品牌视觉升级（草稿）"
+  },
+  {
+    "summary": "寻找东南亚、中东渠道代理。",
+    "description": "阀门制造企业寻找海外渠道代理，提供样品与认证支持。",
+    "category": "supply",
+    "city": "深圳",
+    "budget_min": 20000000,
+    "budget_max": null,
+    "budget_note": "可面议",
+    "status": "published",
+    "created_at": "2026-11-28T10:00:00+08:00",
+    "updated_at": "2026-12-02T10:00:00+08:00",
+    "view_count": 77,
+    "quote_count": 2,
+    "owner": {
+      "member_id": "mem_0002",
+      "nickname": "顾清和",
+      "company_name": "澄川供应链（虚构）",
+      "verified": true
+    },
+    "contact": {
+      "contact_name": "顾清和",
+      "contact_phone": "13900000001"
+    },
+    "attachments": [],
+    "id": "dm_3008",
+    "title": "工业阀门海外渠道合作"
+  }
+]

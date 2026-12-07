@@ -1,0 +1,9 @@
+<view class="page-signup-result">
+  <t-icon name="check-circle" />
+  <view class="title">{{view.activityTitle}}</view>
+  <view class="meta">{{view.startAt}} · {{view.venueName}}</view>
+  <t-tag theme="primary">{{view.stateText}}</t-tag>
+  <view class="queue">排队号 {{view.queueNo}}</view>
+  <image class="qr" src="{{view.qrCode}}" />
+  <t-button wx:if="{{view.canCancel}}" variant="outline">取消报名</t-button>
+</view>

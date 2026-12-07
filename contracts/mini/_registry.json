@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "description": "小程序消费方契约的页面清单。每个页面一份 JSON Schema（同目录 <key>.json），用例参数写在契约的 x-cases 内。",
+  "pages": [
+    {
+      "key": "home",
+      "name": "首页",
+      "contract": "home.json",
+      "miniapp": "miniapp/src/pages/home/index.ts"
+    },
+    {
+      "key": "activity-list",
+      "name": "活动列表",
+      "contract": "activity-list.json",
+      "miniapp": "miniapp/src/pages/activity-list/index.ts"
+    },
+    {
+      "key": "activity-detail",
+      "name": "活动详情",
+      "contract": "activity-detail.json",
+      "miniapp": "miniapp/src/pages/activity-detail/index.ts"
+    },
+    {
+      "key": "signup-result",
+      "name": "报名结果",
+      "contract": "signup-result.json",
+      "miniapp": "miniapp/src/pages/signup-result/index.ts"
+    },
+    {
+      "key": "demand-square",
+      "name": "需求广场",
+      "contract": "demand-square.json",
+      "miniapp": "miniapp/src/pages/demand-square/index.ts"
+    },
+    {
+      "key": "demand-detail",
+      "name": "需求详情",
+      "contract": "demand-detail.json",
+      "miniapp": "miniapp/src/pages/demand-detail/index.ts"
+    },
+    {
+      "key": "demand-publish",
+      "name": "发布需求",
+      "contract": "demand-publish.json",
+      "miniapp": "miniapp/src/pages/demand-publish/index.ts"
+    },
+    {
+      "key": "verification",
+      "name": "认证",
+      "contract": "verification.json",
+      "miniapp": "miniapp/src/pages/verification/index.ts"
+    },
+    {
+      "key": "profile",
+      "name": "我的",
+      "contract": "profile.json",
+      "miniapp": "miniapp/src/pages/profile/index.ts"
+    },
+    {
+      "key": "my-demands",
+      "name": "我的需求",
+      "contract": "my-demands.json",
+      "miniapp": "miniapp/src/pages/my-demands/index.ts"
+    },
+    {
+      "key": "my-signups",
+      "name": "我的报名",
+      "contract": "my-signups.json",
+      "miniapp": "miniapp/src/pages/my-signups/index.ts"
+    },
+    {
+      "key": "butler-chat",
+      "name": "管家对话",
+      "contract": "butler-chat.json",
+      "miniapp": "miniapp/src/pages/butler-chat/index.ts"
+    }
+  ]
+}

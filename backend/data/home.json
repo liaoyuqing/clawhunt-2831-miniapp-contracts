@@ -1,0 +1,48 @@
+{
+  "banners": [
+    {
+      "id": "bn_1",
+      "image_url": "https://static.example.com/banners/bn_1.jpg",
+      "link_type": "activity",
+      "link_value": "act_1001",
+      "sort": 1
+    },
+    {
+      "id": "bn_2",
+      "image_url": "https://static.example.com/banners/bn_2.jpg",
+      "link_type": "demand",
+      "link_value": "dm_3001",
+      "sort": 2
+    }
+  ],
+  "quick_entries": [
+    {
+      "key": "demand_square",
+      "title": "需求广场",
+      "icon_url": "https://static.example.com/icons/demand.png",
+      "enabled": true,
+      "badge": null
+    },
+    {
+      "key": "activity_list",
+      "title": "活动日历",
+      "icon_url": "https://static.example.com/icons/calendar.png",
+      "enabled": true,
+      "badge": "3"
+    },
+    {
+      "key": "my_signups",
+      "title": "我的报名",
+      "icon_url": "https://static.example.com/icons/ticket.png",
+      "enabled": true,
+      "badge": null
+    },
+    {
+      "key": "butler",
+      "title": "会员管家",
+      "icon_url": "https://static.example.com/icons/butler.png",
+      "enabled": true,
+      "badge": "1"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:home",
+  "title": "首页",
+  "description": "首页一次性拉取会员摘要、运营位、快捷入口、统计与近期活动；只声明页面渲染真正读取的字段。",
+  "x-page": "home",
+  "x-miniapp": "miniapp/src/pages/home/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/home",
+    "query": []
+  },
+  "x-cases": [
+    {
+      "id": "home.default",
+      "query": {}
+    }
+  ],
+  "type": "object",
+  "required": [
+    "member",
+    "banners",
+    "quick_entries",
+    "stats",
+    "upcoming_activities"
+  ],
+  "properties": {
+    "member": {
+      "type": "object",
+      "required": [
+        "nickname",
+        "verification_status"
+      ],
+      "properties": {
+        "nickname": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "unsubmitted",
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "banners": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "image_url",
+          "link_value"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "image_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "link_value": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    },
+    "quick_entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "key",
+          "title"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    },
+    "stats": {
+      "type": "object",
+      "required": [
+        "unread_messages"
+      ],
+      "properties": {
+        "unread_messages": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    },
+    "upcoming_activities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "start_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}

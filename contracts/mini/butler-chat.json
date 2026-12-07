@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:butler-chat",
+  "title": "管家对话",
+  "description": "会员管家会话：消息 + 消息内嵌的卡片按钮（两层数组）。",
+  "x-page": "butler-chat",
+  "x-miniapp": "miniapp/src/pages/butler-chat/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/butler/conversations/{conversation_id}/messages",
+    "query": [
+      "limit"
+    ]
+  },
+  "x-cases": [
+    {
+      "id": "butler-chat.but-9001",
+      "path_params": {
+        "conversation_id": "but_9001"
+      },
+      "query": {
+        "limit": 20
+      }
+    }
+  ],
+  "type": "object",
+  "required": [
+    "conversation_id",
+    "title",
+    "butler",
+    "has_more",
+    "messages"
+  ],
+  "properties": {
+    "conversation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "butler": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "has_more": {
+      "type": "boolean"
+    },
+    "messages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "role",
+          "content",
+          "created_at",
+          "cards"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "butler",
+              "member"
+            ]
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "cards": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "type",
+                "title",
+                "action_url"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "action_url": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,15 @@
+<view class="page-home">
+  <view class="greeting">你好，{{view.nickname}}</view>
+  <swiper class="banners">
+    <swiper-item wx:for="{{view.banners}}" wx:key="id">
+      <image src="{{item.image}}" data-link="{{item.link}}" />
+    </swiper-item>
+  </swiper>
+  <t-grid>
+    <t-grid-item wx:for="{{view.entries}}" wx:key="key" text="{{item.title}}" />
+  </t-grid>
+  <view class="unread">未读消息 {{view.unread}}</view>
+  <view class="upcoming">
+    <view wx:for="{{view.upcoming}}" wx:key="id">{{item.title}} · {{item.startAt}}</view>
+  </view>
+</view>

@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:demand-square",
+  "title": "需求广场",
+  "description": "需求广场分页列表 + 筛选字典；budget_min/budget_max 以分为单位。",
+  "x-page": "demand-square",
+  "x-miniapp": "miniapp/src/pages/demand-square/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/demands",
+    "query": [
+      "page",
+      "page_size",
+      "category",
+      "keyword"
+    ]
+  },
+  "x-cases": [
+    {
+      "id": "demand-square.page-1",
+      "query": {
+        "page": 1,
+        "page_size": 10
+      }
+    }
+  ],
+  "type": "object",
+  "required": [
+    "items",
+    "page",
+    "total",
+    "has_more",
+    "filters"
+  ],
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "category",
+          "city",
+          "budget_min",
+          "budget_max",
+          "status",
+          "created_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "city": {
+            "type": "string",
+            "minLength": 1
+          },
+          "budget_min": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "budget_max": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "pending_review",
+              "published",
+              "matched",
+              "closed",
+              "rejected"
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "has_more": {
+      "type": "boolean"
+    },
+    "filters": {
+      "type": "object",
+      "required": [
+        "categories",
+        "cities"
+      ],
+      "properties": {
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "cities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

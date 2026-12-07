@@ -1,0 +1,12 @@
+<view class="page-activity-detail">
+  <view class="title">{{view.title}}</view>
+  <view class="meta">{{view.startAt}} - {{view.endAt}} · {{view.venueName}}（{{view.city}}）</view>
+  <view class="seats">{{view.seats}}</view>
+  <view class="deadline">报名截止 {{view.deadline}}</view>
+  <t-tag theme="primary">{{view.stateText}}</t-tag>
+  <view class="host">主办：{{view.host}}</view>
+  <view class="agenda">
+    <view wx:for="{{view.agenda}}" wx:key="time">{{item.time}} {{item.title}}</view>
+  </view>
+  <view class="notice">{{view.notice}}</view>
+</view>

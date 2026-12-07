@@ -1,0 +1,8 @@
+<view class="page-my-demands">
+  <view class="summary">我发布的需求 {{view.total}} 条</view>
+  <view class="card" wx:for="{{view.items}}" wx:key="id">
+    <view class="title">{{item.title}}</view>
+    <view class="meta">{{item.createdAt}} · 浏览 {{item.views}} · 对接 {{item.quotes}}</view>
+    <t-tag>{{item.statusText}}</t-tag>
+  </view>
+</view>

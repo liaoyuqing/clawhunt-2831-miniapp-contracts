@@ -1,0 +1,10 @@
+<view class="page-butler-chat">
+  <view class="header">{{view.title}} · {{view.butlerName}}</view>
+  <view class="message {{item.role}}" wx:for="{{view.messages}}" wx:key="id">
+    <view class="bubble">{{item.content}}</view>
+    <view class="time">{{item.createdAt}}</view>
+    <view class="cards">
+      <view class="card" wx:for="{{item.cards}}" wx:for-item="card" wx:key="actionUrl">{{card.title}}</view>
+    </view>
+  </view>
+</view>

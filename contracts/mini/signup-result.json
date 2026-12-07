@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:signup-result",
+  "title": "报名结果",
+  "description": "报名结果页读取报名记录；state 是 signup_state 的同一套 6 值枚举（无 null）。",
+  "x-page": "signup-result",
+  "x-miniapp": "miniapp/src/pages/signup-result/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/signups/{signup_id}",
+    "query": []
+  },
+  "x-cases": [
+    {
+      "id": "signup-result.waitlisted",
+      "path_params": {
+        "signup_id": "sg_2006"
+      },
+      "query": {}
+    },
+    {
+      "id": "signup-result.approved",
+      "path_params": {
+        "signup_id": "sg_2001"
+      },
+      "query": {}
+    }
+  ],
+  "type": "object",
+  "required": [
+    "id",
+    "activity_title",
+    "venue_name",
+    "start_at",
+    "state",
+    "qr_code_url",
+    "queue_no",
+    "can_cancel"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "activity_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "venue_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "start_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "cancelled",
+        "attended",
+        "waitlisted"
+      ]
+    },
+    "qr_code_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "queue_no": {
+      "type": "string",
+      "minLength": 1
+    },
+    "can_cancel": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,15 @@
+{
+  "description": "会员空间小程序 v1（契约测试用示例工程，接口以 contracts/mini 为准）",
+  "miniprogramRoot": "miniapp/src/",
+  "compileType": "miniprogram",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "appid": "touristappid",
+  "projectname": "member-space-miniapp",
+  "libVersion": "3.6.4"
+}

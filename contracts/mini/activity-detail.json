@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:mini-contract:activity-detail",
+  "title": "活动详情",
+  "description": "活动详情含场地、主办方、议程与当前会员的报名状态；signup_state 的 6 个枚举值必须与后端一致。",
+  "x-page": "activity-detail",
+  "x-miniapp": "miniapp/src/pages/activity-detail/index.ts",
+  "x-api": {
+    "method": "GET",
+    "path": "/api/mini/activities/{activity_id}",
+    "query": []
+  },
+  "x-cases": [
+    {
+      "id": "activity-detail.approved",
+      "path_params": {
+        "activity_id": "act_1001"
+      },
+      "query": {}
+    },
+    {
+      "id": "activity-detail.waitlisted",
+      "path_params": {
+        "activity_id": "act_1006"
+      },
+      "query": {}
+    }
+  ],
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "start_at",
+    "end_at",
+    "venue",
+    "capacity",
+    "enrolled_count",
+    "signup_state",
+    "signup_deadline",
+    "organizer",
+    "agenda",
+    "notice"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "start_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "end_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "venue": {
+      "type": "object",
+      "required": [
+        "name",
+        "city"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "city": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "capacity": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "enrolled_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "signup_state": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "pending",
+        "approved",
+        "rejected",
+        "cancelled",
+        "attended",
+        "waitlisted",
+        null
+      ]
+    },
+    "signup_deadline": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "organizer": {
+      "type": "object",
+      "required": [
+        "brand_name"
+      ],
+      "properties": {
+        "brand_name": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": true
+    },
+    "agenda": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "time",
+          "title"
+        ],
+        "properties": {
+          "time": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    },
+    "notice": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": true
+}
